@@ -1,0 +1,15 @@
+node_modules/
+.daedala/
+web/dist/
+out/
+local/
+*.log
+.DS_Store
+# baked packs (npm run bake); camp.json, the layout every layer reads, is kept in git
+web/public/data/desert/
+# the fire's frames (npm run bake -- fire); its gates, which the campers' bake reads, are kept
+web/public/data/fire/*
+!web/public/data/fire/gates.json
+# the dog (npm run bake -- dog, a few seconds)
+web/public/data/dog/
+scenes/out/

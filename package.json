@@ -1,0 +1,29 @@
+{
+  "name": "ember-wash",
+  "private": true,
+  "type": "module",
+  "description": "A desert campfire built from kindling: two campers build and tend a fire on a sandy bench above a dry wash, a dog waits for the hot dogs, and the Milky Way rises over the ranges. Made with Daedala, live in three.js WebGPU.",
+  "license": "MIT",
+  "homepage": "https://metavert.io/3dweb/ember-wash",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "bake": "node --import ./tools/register.mjs tools/daedala-cli.mjs bake",
+    "test": "node --import ./tools/register.mjs tools/daedala-cli.mjs test scenes && node tools/check-data.mjs",
+    "daedala": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+    "dev": "vite web",
+    "build": "vite build web",
+    "preview": "vite preview web",
+    "shot": "node tools/shot.mjs",
+    "bake:all": "npm run bake -- camp && npm run bake -- props && npm run bake -- land && npm run bake -- plants && npm run bake -- rocks && npm run bake -- fire && npm run bake -- dog"
+  },
+  "dependencies": {
+    "daedala": "github:metavert-io/daedala#v0.1.4",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "vite": "^7.0.0"
+  }
+}

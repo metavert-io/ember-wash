@@ -1,0 +1,89 @@
+{
+ "stances": {
+  "camperA@96.03": 0.05
+ },
+ "walks": {
+  "camperA@185.36": [
+   "wrist05",
+   "split01"
+  ],
+  "camperA@202.91": [
+   "log04"
+  ],
+  "camperA@2.04": [
+   "finger02"
+  ],
+  "camperA@194.51": [
+   "log04"
+  ],
+  "camperA@31.11": [
+   "finger02"
+  ],
+  "camperB@73.13": [
+   "finger02"
+  ],
+  "camperA@8.45": [
+   "pencil25",
+   "pencil10"
+  ],
+  "camperA@93.34": [
+   "wrist06"
+  ],
+  "camperB@72.76": [
+   "finger02"
+  ],
+  "camperB@135.03": [
+   "wrist03"
+  ],
+  "camperB@196.28": [
+   "wrist05"
+  ]
+ },
+ "what": "where the baked motion found a foot or a shin in a piece on a pile: squats and kneels moved back along their facing (stances, m) or away from the piece (offsets, [dx, dz] m), keyed by actor@start; ways walked round pieces, keyed by actor@middle (tools/people/pin-contacts.mjs, read by scenes/people/apart.ts)",
+ "offsets": {
+  "camperA@179.54": [
+   0.005,
+   0.088
+  ],
+  "camperA@325.52": [
+   -0.035,
+   0.05
+  ],
+  "camperB@176.49": [
+   -0.083,
+   0.051
+  ],
+  "camperB@191.74": [
+   -0.071,
+   0.025
+  ],
+  "camperB@333.47": [
+   -0.1,
+   0.065
+  ],
+  "camperB@128.39": [
+   -0.057,
+   -0.008
+  ],
+  "camperA@83.25": [
+   -0.13,
+   0.27
+  ],
+  "camperA@1195.53": [
+   -0.037,
+   0.001
+  ],
+  "camperA@1765.69": [
+   0.058,
+   -0.016
+  ],
+  "camperB@908.9": [
+   0,
+   0.06
+  ],
+  "camperA@1163.31": [
+   0.058,
+   -0.016
+  ]
+ }
+}

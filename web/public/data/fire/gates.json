@@ -1,0 +1,702 @@
+{
+ "note": "Seconds after the match (actions.ignition.t). gates: when the fire is ready for each next step, from a run of the fire tended as a camper would (each step of actions.json's fuel laid the moment the fire was ready for it). markers: moments of the fire as the page plays it (actions.json as it is), for the timeline's jumps. lying: the wood in the ring (pieces as capsules: a split round its quarter round's centroid, as thick as the circle inscribed in it) and the bed of coals when the logs and the late splits go on.",
+ "ignition": 62.17,
+ "from": "actions.json fuel 44 pieces",
+ "gates": {
+  "kindlingCaught": 14.8,
+  "pencils": 18.8,
+  "fingers": 40.3,
+  "wrists": 88.3,
+  "splits": 123.8,
+  "coals": 269.8,
+  "roast": 310.3,
+  "late": 730.3,
+  "sticksCaught": 93.3,
+  "splitsCaught": 183.3,
+  "logsCaught": 302.8,
+  "emberBed": 293.3
+ },
+ "markers": {
+  "tinderCaught": 4.3,
+  "kindlingCaught": 14.8,
+  "pencils": 21.3,
+  "fingers": 71.8,
+  "wrists": 88.3,
+  "splits": 123.8,
+  "coals": 269.8,
+  "roast": 314.8,
+  "late": 861.3,
+  "teepeeCollapse": 64.8,
+  "sticksCaught": 93.3,
+  "splitsCaught": 181.8,
+  "logsCaught": 306.3,
+  "fullBlaze": 375.3,
+  "emberBed": 293.3,
+  "deepestBed": 2217.8,
+  "embers": 1968.3
+ },
+ "lying": {
+  "coals": {
+   "t": 332,
+   "bed": {
+    "x": 0,
+    "y": -0.05,
+    "z": 0,
+    "R": 0.107,
+    "h": 0.038
+   },
+   "pieces": [
+    {
+     "id": "finger09",
+     "type": "stick",
+     "length": 0.4806,
+     "diameter": 0.0239,
+     "radius": 0.012,
+     "pos": [
+      0.047,
+      -0.007,
+      -0.087
+     ],
+     "quat": [
+      0.1298,
+      0.7178,
+      -0.6753,
+      0.1086
+     ]
+    },
+    {
+     "id": "finger10",
+     "type": "stick",
+     "length": 0.4712,
+     "diameter": 0.0256,
+     "radius": 0.013,
+     "pos": [
+      0.095,
+      0.011,
+      -0.062
+     ],
+     "quat": [
+      0.5052,
+      0.6214,
+      -0.5475,
+      0.2426
+     ]
+    },
+    {
+     "id": "finger12",
+     "type": "stick",
+     "length": 0.3641,
+     "diameter": 0.023,
+     "radius": 0.011,
+     "pos": [
+      0.08,
+      0,
+      0.049
+     ],
+     "quat": [
+      -0.4382,
+      0.4258,
+      0.4871,
+      0.6241
+     ]
+    },
+    {
+     "id": "finger14",
+     "type": "stick",
+     "length": 0.4826,
+     "diameter": 0.0215,
+     "radius": 0.01,
+     "pos": [
+      -0.005,
+      -0.007,
+      0.11
+     ],
+     "quat": [
+      -0.664,
+      0.0419,
+      0.2077,
+      0.717
+     ]
+    },
+    {
+     "id": "finger15",
+     "type": "stick",
+     "length": 0.3967,
+     "diameter": 0.0223,
+     "radius": 0.011,
+     "pos": [
+      -0.055,
+      0.011,
+      0.084
+     ],
+     "quat": [
+      -0.6318,
+      -0.1615,
+      0.0218,
+      0.7578
+     ]
+    },
+    {
+     "id": "finger16",
+     "type": "stick",
+     "length": 0.4404,
+     "diameter": 0.0258,
+     "radius": 0.013,
+     "pos": [
+      -0.08,
+      -0.001,
+      0.038
+     ],
+     "quat": [
+      -0.6413,
+      -0.347,
+      -0.1526,
+      0.6671
+     ]
+    },
+    {
+     "id": "finger01",
+     "type": "stick",
+     "length": 0.3683,
+     "diameter": 0.0205,
+     "radius": 0.01,
+     "pos": [
+      -0.11,
+      0.007,
+      -0.01
+     ],
+     "quat": [
+      -0.5351,
+      -0.5349,
+      -0.2979,
+      0.5821
+     ]
+    },
+    {
+     "id": "finger02",
+     "type": "stick",
+     "length": 0.4478,
+     "diameter": 0.0238,
+     "radius": 0.012,
+     "pos": [
+      -0.093,
+      0.014,
+      -0.062
+     ],
+     "quat": [
+      0.0738,
+      -0.4958,
+      0.7766,
+      0.3816
+     ]
+    },
+    {
+     "id": "wrist06",
+     "type": "stick",
+     "length": 0.552,
+     "diameter": 0.0358,
+     "radius": 0.018,
+     "pos": [
+      0.035,
+      0.082,
+      -0.106
+     ],
+     "quat": [
+      0.0539,
+      0.7677,
+      0.6342,
+      0.0749
+     ]
+    },
+    {
+     "id": "wrist07",
+     "type": "stick",
+     "length": 0.4946,
+     "diameter": 0.0465,
+     "radius": 0.023,
+     "pos": [
+      0.133,
+      0.01,
+      -0.054
+     ],
+     "quat": [
+      0.3656,
+      0.5976,
+      -0.6108,
+      0.369
+     ]
+    },
+    {
+     "id": "wrist08",
+     "type": "stick",
+     "length": 0.5569,
+     "diameter": 0.0384,
+     "radius": 0.019,
+     "pos": [
+      0.083,
+      0.066,
+      0.06
+     ],
+     "quat": [
+      -0.4579,
+      0.4164,
+      0.4128,
+      0.6683
+     ]
+    },
+    {
+     "id": "wrist09",
+     "type": "stick",
+     "length": 0.5311,
+     "diameter": 0.0536,
+     "radius": 0.027,
+     "pos": [
+      0.012,
+      0.243,
+      0.161
+     ],
+     "quat": [
+      -0.11,
+      0.0949,
+      0.0312,
+      0.9889
+     ]
+    },
+    {
+     "id": "wrist10",
+     "type": "stick",
+     "length": 0.5285,
+     "diameter": 0.0531,
+     "radius": 0.026,
+     "pos": [
+      -0.09,
+      0.189,
+      0.079
+     ],
+     "quat": [
+      -0.4325,
+      -0.3202,
+      -0.0801,
+      0.839
+     ]
+    },
+    {
+     "id": "wrist01",
+     "type": "stick",
+     "length": 0.5672,
+     "diameter": 0.0438,
+     "radius": 0.022,
+     "pos": [
+      -0.111,
+      0.045,
+      -0.025
+     ],
+     "quat": [
+      -0.5034,
+      -0.5694,
+      -0.3779,
+      0.5287
+     ]
+    },
+    {
+     "id": "split09",
+     "type": "split",
+     "length": 0.4378,
+     "diameter": 0.1575,
+     "radius": 0.033,
+     "pos": [
+      0.018,
+      0.143,
+      -0.168
+     ],
+     "quat": [
+      0.0508,
+      0.8431,
+      0.5348,
+      0.0241
+     ],
+     "capsule": "centroid"
+    },
+    {
+     "id": "split05",
+     "type": "split",
+     "length": 0.448,
+     "diameter": 0.1644,
+     "radius": 0.034,
+     "pos": [
+      0.002,
+      0.051,
+      0.164
+     ],
+     "quat": [
+      0.7915,
+      0.0044,
+      0.1901,
+      0.5809
+     ],
+     "capsule": "centroid"
+    },
+    {
+     "id": "split10",
+     "type": "split",
+     "length": 0.446,
+     "diameter": 0.1518,
+     "radius": 0.031,
+     "pos": [
+      0.15,
+      0.094,
+      0.02
+     ],
+     "quat": [
+      -0.4159,
+      0.5197,
+      0.5035,
+      0.5509
+     ],
+     "capsule": "centroid"
+    },
+    {
+     "id": "split06",
+     "type": "split",
+     "length": 0.4012,
+     "diameter": 0.1557,
+     "radius": 0.032,
+     "pos": [
+      -0.176,
+      0.187,
+      -0.017
+     ],
+     "quat": [
+      -0.3647,
+      -0.6406,
+      -0.3016,
+      0.6048
+     ],
+     "capsule": "centroid"
+    },
+    {
+     "id": "finger11.1",
+     "type": "stick",
+     "length": 0.1756,
+     "diameter": 0.0196,
+     "radius": 0.01,
+     "pos": [
+      0.16,
+      -0.029,
+      -0.031
+     ],
+     "quat": [
+      -0.3213,
+      0.5438,
+      0.629,
+      0.4533
+     ]
+    },
+    {
+     "id": "finger13.2.1",
+     "type": "stick",
+     "length": 0.1539,
+     "diameter": 0.0199,
+     "radius": 0.009,
+     "pos": [
+      -0.061,
+      -0.018,
+      -0.01
+     ],
+     "quat": [
+      -0.678,
+      0.1931,
+      0.4332,
+      0.5616
+     ]
+    }
+   ]
+  },
+  "late": {
+   "t": 923.5,
+   "bed": {
+    "x": 0,
+    "y": -0.05,
+    "z": 0,
+    "R": 0.154,
+    "h": 0.054
+   },
+   "pieces": [
+    {
+     "id": "wrist07",
+     "type": "stick",
+     "length": 0.4946,
+     "diameter": 0.0465,
+     "radius": 0.023,
+     "pos": [
+      0.133,
+      0.01,
+      -0.054
+     ],
+     "quat": [
+      0.3656,
+      0.5976,
+      -0.6108,
+      0.369
+     ]
+    },
+    {
+     "id": "wrist09",
+     "type": "stick",
+     "length": 0.5311,
+     "diameter": 0.0536,
+     "radius": 0.023,
+     "pos": [
+      0.01,
+      0.173,
+      0.134
+     ],
+     "quat": [
+      -0.5283,
+      0.0798,
+      0.1498,
+      0.8319
+     ]
+    },
+    {
+     "id": "wrist10",
+     "type": "stick",
+     "length": 0.5285,
+     "diameter": 0.0531,
+     "radius": 0.025,
+     "pos": [
+      -0.09,
+      0.164,
+      0.079
+     ],
+     "quat": [
+      -0.4615,
+      -0.3149,
+      -0.0855,
+      0.825
+     ]
+    },
+    {
+     "id": "split09",
+     "type": "split",
+     "length": 0.4378,
+     "diameter": 0.1575,
+     "radius": 0.033,
+     "pos": [
+      0.019,
+      0.099,
+      -0.159
+     ],
+     "quat": [
+      0.0589,
+      0.7823,
+      0.6198,
+      0.0224
+     ],
+     "capsule": "centroid"
+    },
+    {
+     "id": "split05",
+     "type": "split",
+     "length": 0.448,
+     "diameter": 0.1644,
+     "radius": 0.034,
+     "pos": [
+      0,
+      0.013,
+      0.171
+     ],
+     "quat": [
+      0.7435,
+      0.0048,
+      0.1785,
+      0.6445
+     ],
+     "capsule": "centroid"
+    },
+    {
+     "id": "split10",
+     "type": "split",
+     "length": 0.446,
+     "diameter": 0.1518,
+     "radius": 0.031,
+     "pos": [
+      0.15,
+      0.094,
+      0.02
+     ],
+     "quat": [
+      -0.4159,
+      0.5197,
+      0.5035,
+      0.5509
+     ],
+     "capsule": "centroid"
+    },
+    {
+     "id": "split06",
+     "type": "split",
+     "length": 0.4012,
+     "diameter": 0.1557,
+     "radius": 0.032,
+     "pos": [
+      -0.168,
+      0.13,
+      -0.018
+     ],
+     "quat": [
+      -0.4266,
+      -0.6055,
+      -0.3528,
+      0.5717
+     ],
+     "capsule": "centroid"
+    },
+    {
+     "id": "log01",
+     "type": "log",
+     "length": 0.446,
+     "diameter": 0.1047,
+     "radius": 0.052,
+     "pos": [
+      0.091,
+      0.174,
+      -0.091
+     ],
+     "quat": [
+      -0.676,
+      0.2055,
+      0.2051,
+      0.6773
+     ]
+    },
+    {
+     "id": "log02",
+     "type": "log",
+     "length": 0.3933,
+     "diameter": 0.1139,
+     "radius": 0.057,
+     "pos": [
+      -0.083,
+      0.244,
+      0.083
+     ],
+     "quat": [
+      -0.4818,
+      0.5168,
+      0.5268,
+      0.4726
+     ]
+    },
+    {
+     "id": "wrist06.2.1",
+     "type": "stick",
+     "length": 0.0789,
+     "diameter": 0.0358,
+     "radius": 0.011,
+     "pos": [
+      0.022,
+      -0.006,
+      0.096
+     ],
+     "quat": [
+      0.0702,
+      0.555,
+      0.8271,
+      0.0542
+     ]
+    },
+    {
+     "id": "wrist06.1.1.1",
+     "type": "stick",
+     "length": 0.1577,
+     "diameter": 0.0358,
+     "radius": 0.018,
+     "pos": [
+      0.023,
+      -0.025,
+      -0.2
+     ],
+     "quat": [
+      0.0593,
+      0.7095,
+      0.6987,
+      0.0693
+     ]
+    },
+    {
+     "id": "wrist08.1",
+     "type": "stick",
+     "length": 0.1591,
+     "diameter": 0.0384,
+     "radius": 0.017,
+     "pos": [
+      0.233,
+      -0.014,
+      0.098
+     ],
+     "quat": [
+      -0.5599,
+      0.3475,
+      0.5048,
+      0.5577
+     ]
+    },
+    {
+     "id": "wrist08.2.1.1.1",
+     "type": "stick",
+     "length": 0.0796,
+     "diameter": 0.0384,
+     "radius": 0.014,
+     "pos": [
+      -0.095,
+      0.007,
+      -0.008
+     ],
+     "quat": [
+      -0.5278,
+      0.3721,
+      0.4758,
+      0.5971
+     ]
+    },
+    {
+     "id": "wrist01.2.1",
+     "type": "stick",
+     "length": 0.081,
+     "diameter": 0.0438,
+     "radius": 0.017,
+     "pos": [
+      0.102,
+      0.044,
+      -0.04
+     ],
+     "quat": [
+      -0.5523,
+      -0.53,
+      -0.4146,
+      0.4921
+     ]
+    },
+    {
+     "id": "wrist01.1.1.1",
+     "type": "stick",
+     "length": 0.1621,
+     "diameter": 0.0438,
+     "radius": 0.022,
+     "pos": [
+      -0.218,
+      -0.024,
+      -0.001
+     ],
+     "quat": [
+      -0.5701,
+      -0.514,
+      -0.428,
+      0.4772
+     ]
+    }
+   ]
+  }
+ }
+}

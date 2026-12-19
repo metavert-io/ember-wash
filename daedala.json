@@ -1,0 +1,136 @@
+{
+  "name": "ember-wash",
+  "title": "Ember Wash",
+  "description": "A desert campfire built from kindling: two campers build and tend a fire on a sandy bench above a dry wash, a dog waits for the hot dogs, and the Milky Way rises over the ranges. The fire burns through fuel, oxygen and heat piece by piece; the desert, its plants and the sky are grown and placed with Daedala. Live in three.js WebGPU.",
+  "thumbnail": {
+    "src": "thumbnail.jpg",
+    "alt": "Two campers in folding chairs either side of a small campfire at night, the dog beyond the flames, a desert range's dark line behind them and the Milky Way's core rising over it among thousands of stars."
+  },
+  "cli": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+  "scenes": [
+    "scenes/*.ts"
+  ],
+  "bakes": [
+    {
+      "name": "camp",
+      "run": "node --import ./tools/register.mjs bake.mjs",
+      "outputs": [
+        "web/public/data/camp.json",
+        "web/public/data/desert/ring.*"
+      ],
+      "scenes": [
+        "scenes/camp.ts"
+      ],
+      "doc": "The campsite: the fire ring's stones, the woodpile and kindling piece by piece, the tent, chairs, props, the ground and the breeze (camp.json, which the fire's and the campers' bakes read). Run it first."
+    },
+    {
+      "name": "actions",
+      "run": "node --import ./tools/register.mjs tools/people/bake-actions.mjs",
+      "outputs": [
+        "web/public/data/actions.json"
+      ],
+      "scenes": [
+        "scenes/actions.ts"
+      ],
+      "doc": "The campers' timeline: the fire lay piece by piece from the piles (what a real camper builds), the schedule that carries it out, the fuel list the fire burns, the ignition, the roasting forks' tips and what is in whose hand (actions.json). Needs camp.json; reads the fire's gates (fire/gates.json) when they exist."
+    },
+    {
+      "name": "fire",
+      "run": "node --import ./tools/register.mjs tools/fire/bake-fire.mjs",
+      "outputs": [
+        "web/public/data/fire/**"
+      ],
+      "scenes": [
+        "scenes/fire.ts"
+      ],
+      "doc": "The fire: Daedala's campfire solver burns the campers' fuel (actions.json) in the camp's breeze, piece by piece: the frames the page plays (fire.json, segs.bin), the heat round the fire (heat.bin), the hot dogs' browning, and when the fire is ready for each next thing (gates.json, which the campers' bake reads). Needs camp.json and actions.json."
+    },
+    {
+      "name": "people",
+      "run": "node --import ./tools/register.mjs tools/people/bake.mjs",
+      "outputs": [
+        "web/public/data/people/**"
+      ],
+      "scenes": [
+        "scenes/actions.ts",
+        "scenes/people.ts"
+      ],
+      "doc": "The campers: two people made from MakeHuman's CC0 base mesh, targets and system proxies (clothes recoloured as our own garments), fitted, rigged and weighted; the campers' motion performed from actions.json by Daedala's character toolkit and baked as keyframes (people/*.json + .bin, people/tex/*.webp). Needs the assets: node tools/people/fetch-assets.mjs."
+    },
+    {
+      "name": "dog",
+      "run": "node --import ./tools/register.mjs tools/dog/bake.mjs",
+      "outputs": [
+        "web/public/data/dog/**"
+      ],
+      "scenes": [
+        "scenes/dog.ts"
+      ],
+      "doc": "The dog: a medium shepherd-type mix built on its bones with Daedala's character/dog (its skeleton, its body, its coat's pattern) (dog/*.json + .bin). Its motion is worked out in the page from actions.json and the campers' hand-overs, as a function of the story time."
+    },
+    {
+      "name": "props",
+      "run": "node --import ./tools/register.mjs bake-props.mjs",
+      "outputs": [
+        "web/public/data/desert/props.glb",
+        "web/public/data/desert/tent-fly.*"
+      ],
+      "scenes": [
+        "scenes/props.ts",
+        "scenes/tent.ts"
+      ],
+      "doc": "The camp's made things: chairs, cooler, lantern, jug, roasting forks, the hot dogs, the matches and the tent's still parts (props.glb, modelled with generate's kit), and the tent's rainfly breathing in the breeze (the cloth solver's run as a vertex animation, tent-fly.*). Needs camp.json."
+    },
+    {
+      "name": "land",
+      "run": "node --import ./tools/register.mjs bake-land.mjs",
+      "outputs": [
+        "web/public/data/desert/far.*",
+        "web/public/data/desert/land.*",
+        "web/public/data/desert/near.*"
+      ],
+      "scenes": [
+        "scenes/land.ts"
+      ],
+      "doc": "The land: the basin's ranges raised and cut by rivers over four million years (streampower), the camp's bajada, its dry wash, the granite knolls, gullied by rain (erode), the camp's bench set in exactly (far, land and near packs; land.json is what the plants are placed on). Run after camp, before plants."
+    },
+    {
+      "name": "plants",
+      "run": "node --import ./tools/register.mjs bake-plants.mjs",
+      "outputs": [
+        "web/public/data/desert/plants.json",
+        "web/public/data/desert/plants/**"
+      ],
+      "scenes": [
+        "scenes/plants.ts"
+      ],
+      "doc": "The desert's plants: the foliage atlas of the desert sprays (the twig op, photographed by bake) and every plant's place (desertscatter over the land field: water, rock, the wash, competition, nurse trees, cholla patches). The page builds the plants' meshes itself with the desertplant op's builder. Needs the land field."
+    },
+    {
+      "name": "rocks",
+      "run": "node --import ./tools/register.mjs bake-rocks.mjs",
+      "outputs": [
+        "web/public/data/desert/rocks.*"
+      ],
+      "scenes": [
+        "scenes/rocks.ts"
+      ],
+      "doc": "The land's loose rock: a dozen granite stones made by the stone op, placed over the land field as boulders and tors on the rocky ground, stones on the bench and cobbles in the wash (rocks.*). Needs the land."
+    }
+  ],
+  "outputs": [
+    "web/public/data/**"
+  ],
+  "params": "daedala.params.json",
+  "page": {
+    "url": "https://demos.metavert.io/ember-wash/",
+    "dev": "http://127.0.0.1:5173/",
+    "preview": "http://127.0.0.1:4173/",
+    "run": "npm run dev",
+    "build": "npx vite build web",
+    "dist": "web/dist",
+    "entry": "index.html",
+    "shot": "node tools/shot.mjs <url> <out.png> 20000"
+  },
+  "daedala": ">=0.1.4"
+}

@@ -1,0 +1,44 @@
+{
+ "what": "the logs' and the late split's poses as the fire burned them (lowered onto the fire's own run when it was baked on them): pinned, so a re-bake of the campers never moves the fuel under the fire. Delete this file to lower them again onto the fire's current run (and then re-bake the fire).",
+ "pieces": {
+  "log01": {
+   "pos": [
+    0.1,
+    0.2038,
+    -0.1
+   ],
+   "quat": [
+    -0.6767,
+    0.2053,
+    0.2053,
+    0.6767
+   ]
+  },
+  "log02": {
+   "pos": [
+    -0.1,
+    0.2676,
+    0.1
+   ],
+   "quat": [
+    -0.4772,
+    0.5218,
+    0.5218,
+    0.4772
+   ]
+  },
+  "split07": {
+   "pos": [
+    -0.0377,
+    0.3272,
+    0.0133
+   ],
+   "quat": [
+    -0.4085,
+    0.1193,
+    0.5772,
+    0.697
+   ]
+  }
+ }
+}
