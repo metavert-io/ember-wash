@@ -9,7 +9,7 @@ pile. A match is struck and shielded, the fire is built up stick by stick, split
 fuel, air and heat piece by piece. The sun sets, the Earth's shadow rises in the east, night falls, and the Milky Way
 stands over the south range while the campers roast hot dogs and the dog watches every move.
 
-<!-- DEMO_REEL -->
+https://github.com/user-attachments/assets/44d41016-cc9f-4ce7-a301-2726b29ab02c
 
 **See it live** at [demos.metavert.io/ember-wash](https://demos.metavert.io/ember-wash/), in a browser with WebGPU, and
 more about it at [metavert.io/3dweb/ember-wash](https://metavert.io/3dweb/ember-wash).
